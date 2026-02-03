@@ -1,0 +1,202 @@
+color: red,green, etc...
+background-color: red , green, yellow
+border-color: red  ,green,yellow, etc...
+ name: 140 combinations
+
+ RGB(red green blue): 
+ (0-255)(0-255)(0-255) intinsity bw 0-255
+
+background-image:url("imagename.extension");
+background-repeat:repeat-x/repeat-y;
+
+background-postion:top;
+						:bottom 50px right 100px;
+						:left;
+						:right;
+background-size: 
+background-attachment: fixed/scroll;
+
+
+fonts in css:
+
+serf:
+san-serif:
+monosapce
+cursive
+times roman 
+korian
+PROPERTIES:
+1. font-family: sans-serif/system-ui/etc.;
+2. font-style: italic/bold/pblique etc;
+3. font-size: smller,larger,20px etc
+4/ font-weight: normal,bolder,lighter,700,900,100 etc
+5. 
+
+text formatting in css:
+
+properties:-
+text-align="left, right, center , justify"
+text-decoration="overline/underline/line-through/underline overline/none"
+text-transform = "capitalize/ uppercase/ lowercase/ none/ full-width"
+text-indent:c0,30%, -3em
+line-height
+letter-spacing =normal, 2rem, 1px, -1px
+word-spacing = normal,1rem, 4px, 120%, -.4ch
+
+
+
+	SHORTHAND PROPERTIES:-
+1.	used to write multiple vals in a property
+2. saves time and energy
+3. makes our code easy to read
+example:- background, font, margin etc.
+
+background property:
+background-color:red;
+background-image: url(images/bg.jpg);
+background-repeat: no-repeat;
+background-position: left top;
+
+				 TO shorthand 
+
+backgrund: red url(inages/bg.jpg) no-repeat left top
+
+text property:
+font-style: italic;
+font-weight: bold;
+font-size: 10px;
+line-height: 1.2;
+font-family: Ariel, sans-serif;
+
+				TO shorthand
+font: italic bold 10px Areil, sans-serif
+
+
+
+
+border property:
+border-width: 1px;
+border-style: solid;
+border-color: #000;
+
+			TO shorthand
+border: 1px solid #000;
+
+
+
+
+* INHERITANCE IN CSS:
+	 Controlling Inheritance
+
+inherit , inital , unset
+
+inherit:-       if this value is used in any property then that element will inherit that property from its parent
+EXAMPLE:  if we have a div and its color is set to red , suppose we are putting another element into this div name <p>,now we want to color the contents that are inside this p tag
+and we want the same color that is set to div (its parent) to do this we will use inherit value in the property value
+
+
+inital:-       inital uses the default color of browser
+unset:-       means no color
+
+
+
+*************************************************************************************************************
+
+FLEX BOX:
+
+properties:
+ * below mentaioned properties are applied/used in flex-container(div):
+display:flex/block;
+flex-direction: col/row/rev-row/rev-col;
+flex-wrap: nowrap(default)/wrap/wrap-reverse;
+
+align-content: conter/flex-start/flex-end/stretch/space-around
+flex-flow: colunm wrap
+
+
+
+ * below mentaioned properties are applied/used on flex-items:
+order: any numeric value
+flex-basis: changes the widht of flex items (in px)
+flex-grow: numeric value (relatively changes the width of flex items
+flex-shrink: numeric value
+align-self: start/end/center/baseline
+
+flex:grow|shrink|basis(px)
+
+
+
+box-shadow: 1px 2px opacity(px) spread(px) color; 
+
+geadient : used to give different combination background colors.
+TYPES:
+	linear gradient: colors from top to bottom/left to right/right to left /bottom to top
+	abckground:linear-gradient(direction, red,yellow)
+	
+	radial graidents: colors from center or any point and colors in circle manner.
+		(center/right bottom/left bottom/left top
+	repeating linear gradient 
+	repeating radial gradients
+
+
+
+
+*********************************************************************************************************************
+
+writing-mode: Specify whether lines of text are laid out horizontally or vertically:
+
+values:
+horizontal-tb(default) tb-top bottom
+vertical-rl  (right to left)
+
+vertical-lr 
+sideways-rl
+sideways-lr
+
+eg:
+
+writing-mode: values
+
+
+coloumn-count:
+Divide the text in the <div> element into n columns:
+properties:
+coloumn-count: number
+coloumn-gap: number
+colounm-rule:
+colounm-rule-width:
+col-rule-style:
+colounm-rule-color: 2px dotted red 
+colounm-width:
+column-fill:
+colounm-span:The CSS column-span property allows content to span across multiple columns on a multi-column layout. 
+
+colounm
+
+
+
+******************************************************************************************
+
+opacity: 1.5  ---makes evrythng transparent
+
+background: rgba(180,0,0,1.2) --- only makes background transparent
+
+
+
+works with img and gradient bacgrounds together,
+
+background-image: linear-gradient(to rt,color,color) , url('images/floer.jpg')
+background-blend-mode:
+darken/
+overlay/
+screen/
+hard-light
+hue
+differene
+saturation
+
+mix-blend-mode property:
+The mix-blend-mode property specifies how an element's content should blend with its direct parent background.
+
+vaues: same as above
+

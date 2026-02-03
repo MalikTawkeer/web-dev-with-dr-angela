@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>compose</title>
+    <style>
+        input{
+            height: 25px;
+            min-width: 300px;
+            border: none;
+        }
+        textarea{
+            min-width: 300px;
+            border: none;
+        }
+        button{
+            background-color: rgb(76, 219, 119);
+            height: 30px;
+            width: 50px;
+            border: 10px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+        textarea,input{
+            border: none;
+            background-color: rgb(146, 199, 218);
+            border-radius: 5px;
+            padding-inline-start: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <%- include("partials/header.ejs") %>
+    <form action="/compose" method="post">
+
+        <p> <input type="text" name="title" placeholder="Enter Title.."> </p>
+        <p> <textarea name="post" id="body" cols="20" rows="5"></textarea> </p>
+        <p> <button type="submit">Post</button> </p>
+    </form>
+    <%- include("partials/footer.ejs") %>
+</body>
+</html>

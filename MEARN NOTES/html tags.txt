@@ -1,0 +1,144 @@
+						************		*******
+******************************     HTML    *********         ***********************
+						************ 		*******
+
+
+
+
+
+<small></small> 
+<b></b>
+<i></i>
+<strog>/
+<p>
+<sup></sup> super script eg. 10^2
+<sub>/     subs script
+
+<s> </s>   strike line through
+<u> </u>  underline 
+<br/> line break 
+
+<hr> :
+	PROPERTIES:
+	1. width
+	2. size
+	3.color
+	4. noshadow
+	5. align
+NOTE: these prpeties are not now recommended in HTML5 ,now they are used in CSS
+
+<font> this tag provides some attributes: 
+		1. color
+		2. face (ariel, roman, etc fonts)
+		3. size
+
+<pre> jkkkj       ;ojhlhjn </pre>
+
+&nbsp;  (means one space)non- breakeable space entity code
+
+align="center/left/right/justify"
+LISTS---
+TYPES:
+	1. unorderd list -- type(square, disk, circle)
+	2. ordered list -- type(A or a, I or i, 1)
+	3. description list:	
+		1. dl description list
+		2. dt des term
+		3. dd des-describe 
+		
+
+websafecolors.info
+
+<marquee>    brhavior ="slide/alternativ/scroll" 
+		scrollamount="?"
+		direction ="up/down/left/right"
+		scrolldelay="9"
+		loop="4"
+		bgcolor="red"
+		width="30%"
+		height="20%"
+
+
+<img prpperties/> 
+	1. width/height
+	2. src="source/img.extension"
+	3. alt=""
+	4. title
+
+<video> </video>
+ : loop, controls, autoplay, poster="/address/img.jpg", muted
+
+Anchor tag / hyper link : used to link pages 
+	TYPES:
+		1. external page link
+		2. other site link
+		3. internal page link
+		4.mailto link
+<a>jcnhlk</a>
+
+href="" ------>  hyper text reference
+target = "_black/_parent/__top/_self"
+
+internal link: 
+<a href="#part1"> goto to internal part</a> from
+ 
+<a name="part1"></a> to
+
+NOTE: doing internal link with name property is not recommended in html 5, in html5 internal link is done using jqury or javascript
+
+
+mailto :
+
+<a href="mailto:maliktow012@gmail.com?cc=malik@gmail.com&bcc=df&subject=say something!&body=Hey, developer design a beautiful website fot me ">Contact Us</a>
+
+
+
+TABLE:
+	1. cellpading, cellspacing, border, bgcolor, bordercolor, align
+<caption></cap.>
+
+<tr></tr>   table row
+<td></td>   table data
+
+
+colspan and rowspan
+COLSPAN means merging two or more columns
+
+ROWSPAN- means merging two or more rows
+
+
+th:- table heading 
+thead:-  colm names
+tbody:-  details
+tfoot:-  total amount
+
+
+iframe :- used to show any website/ web page/etc into this iframe sometimes youtube videos are also embeded into website pages 
+
+attributes: width, height, src="https://google.com", frameborder, 
+
+
+form: 
+input -types: text, number, radio, email, password etc..
+
+radio buttons:
+<fieldset>
+<legend>Gender</legend>
+Male input->type="radio" name="gender"
+feMale input->type="radio" name="gender"
+</fieldset>
+
+
+dropdown :
+
+<select name="crd_typ id=" ..">
+<option value=""> default </option>
+..................
+................
+...............
+..............
+
+<option value="islam"> islam <option> 
+</select>
+
+

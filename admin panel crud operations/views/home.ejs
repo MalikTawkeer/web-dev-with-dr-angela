@@ -1,0 +1,25 @@
+<%- include("partials/header") -%> <% userList.forEach(function(item){ %>
+
+  <div class="data-item">
+    <h2 id="item-id"><%= item._id %></h2>
+    <h2 id="item-name"><%= item.name %></h2>
+    <h3><%= item.age %></h3>
+    <h3 id="item-email"><%= item.email %></h3>
+    <h3 id="item-phone"><%= item.phone_no %></h3>
+
+    <!-- update button form -->
+    <form action="/update" method="post">
+      <input type="text" name="updateNameTxt" required/>
+      <button type="submit" name="updateBtn" value="<%= item._id %>">Update</button>
+    </form>
+
+    <!-- delete button form -->
+    <form action="/delete" method="post">
+    <button type="submit" name="delBtn" value=" <%= item._id %> ">
+      Delete
+    </button>
+  </form>
+    <button type="button">Insert</button>
+  </div>
+
+<% }); %> <%- include("partials/footer") -%>

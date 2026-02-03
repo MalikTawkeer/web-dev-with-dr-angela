@@ -1,0 +1,100 @@
+how to install 
+goto moongobd.com wesite -> server -> select windows platform with msi file
+then install 
+
+
+HOW TO START MONGOBD INTO HYPER TERMINAL:
+
+goto hyper -> enter command cd ~ to switch to default folder i.e users/name
+create a file using command " touch .bash_profile "
+then write another command " vim .bash_profile " to open this in vim editor
+
+ In vim, hit the I key on the keyboard to enter insert mode.
+NOTE: version number
+paste below lines of code:- 
+alias mongod="/c/Program\ files/MongoDB/Server/6.0/bin/mongod.exe"
+alias mongo="/c/Program\ Files/MongoDB/Server/6.0/bin/mongo.exe"
+
+in versions 6.0 or above there we need to manually download mongodb shell by:
+
+download mongodb shell zip
+extract it into any folder
+after extraction open the folder then copy/cut the file there " mongosh.exe "
+into mongoDB folder which is present in " c/program files/mongoDB/Server/6.0/bin " folder.
+then goto Hyper terminal write down abouve commands again DONE!'
+
+
+
+HOW TO START MONGOBD:
+
+open terminal
+mongod enter
+new tab :
+mongo enter Enjoy 
+  
+visit documentation for mongoDB crud operations
+
+
+* commands:
+show dbs -> shows all databases.
+use dbName -> changes database to given dbName.
+
+
+* 
+SQL               MONGOBD
+table               collections
+row                 document
+
+330 - MongoDB CRUD Operations in the Shell Create:-
+
+db.products.insertOne({js object}) -> sHit enter -> to insert single js object / data at a time
+db.products.insertMany({js object}) -> sHit enter -> to insert many js object / data at a time
+
+
+331 - MongoDB CRUD Operations in the Shell Reading & Queries
+
+db.collectionName.find()
+db.collectionName.find().forEach(printjson)
+
+
+
+
+* INSERT COLLECTION INTO DB:
+
+1. Create Operations:
+
+*Insert one record at a time:-
+db.collectionName.insertOne( {name: "malik", dob: 10/2/1212, ....} )
+
+*Insert many record at a time:-
+db.collectionName.insertOne( {name: "malik", dob: 10/2/1212, ....}, {name:"sd",dob: 023} ,.... )
+
+
+
+*READ OPERATIONS in shell: 
+
+db.collection.find(query, projection);
+-------------> visit documentation for further
+
+db.collectionName.find({name:"malk"}) --> returns a record from collection.
+db.collectionName.find({price:{$gt:1}}) --> returns a record whose price is > 1
+
+
+
+
+*DELETE OPERATION:-
+
+db.deleteOne({name:val})
+db.deleteMany({name:val},{nsm:vsl},....)
+
+
+* To connect nodejs with mongo DB we have two approaches for this :
+
+1. Native Driver
+2. Moongose
+
+
+
+
+
+

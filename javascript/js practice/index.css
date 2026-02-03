@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+}
+
+.about-div-parent{
+    
+    padding: 10px;
+    text-align: center;
+    
+}
+
+.right-part{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+
+.about-div-child{
+    background-color:gainsboro;
+    
+    border-radius: 5px;
+    width: auto;
+    
+    margin: 0px auto;
+}
+
+h1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgba(0, 0, 0, 0.752);
+    margin-bottom: 5px;
+}
+h4{
+    font-family: monospace;
+    color: gray;
+    margin-bottom: 20px;
+}
+
+.img-part img{
+    border-radius: 10px;
+    width: 150px;
+    height: 170px;
+}
+
+.txt-part{
+    text-align: center;
+    width: 300px;
+}
+.txt-part p button{
+    background: red;
+    border: none;
+    font-family: cursive;
+    margin-right: 0px;
+
+    margin-bottom: 5px;
+    font-size: 15px;
+}
+
+.txt-part-btns{
+    border-radius: 5px;
+    position: absolute;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.history{
+    padding: 30px 20px;
+    background-color: rgb(66, 139, 66);
+    height: 110px;
+}

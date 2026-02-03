@@ -1,0 +1,19 @@
+h1{
+    color: rgb(35, 249, 7);
+}
+
+.inivisible{
+    visibility: hidden;
+}
+
+.visible{
+    visibility: visible;
+}
+
+.n{
+    background-color: rgb(12, 159, 146);
+}
+
+.huge-text-size{
+    font-size: 10rem;
+}

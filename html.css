@@ -1,0 +1,14 @@
+.big-title{
+	font-size: 20rem;
+	color: green;
+	font-familt: cursive;
+}
+
+body{
+	background-color: gray;
+}
+
+.mar-50{
+	margin: 10px;
+	padding: 20px;
+}

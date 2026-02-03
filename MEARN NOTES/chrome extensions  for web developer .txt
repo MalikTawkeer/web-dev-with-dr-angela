@@ -1,0 +1,16 @@
+ColorPick Eyedropper
+
+css peeper
+
+google fonts 
+
+awesome fonts
+
+wireframe home
+
+lorem ipsum
+
+manifier.org :-
+	 used to reduce css or js file size by manifying it. after this when browser will load it 
+browser will take less time to load the file hence fastspeed.
+

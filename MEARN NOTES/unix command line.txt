@@ -1,0 +1,30 @@
+ls :- used to list directories of current folder.
+
+cd folder-name :- used to change from one folder to another.
+
+cd ~ :- used to go bavk to root directory
+
+cd.. :- used to go back to the previous folder
+
+
+
+
+*CREATING OPENING AND REMOVING FILES
+
+pwd : print working command
+
+	1. mkdir folder-name
+	2.create files :
+		* touch file-name.extension -:creates new file
+			touch file.txt
+		* open file-name.extension   -:opens a file
+			start file.txt
+		* open application-name file-name.extension -: opens a file into specified application
+			start chrome file.html
+
+	3. deleting a file:- 	rm file-name.txt
+		rm hekk.txt
+
+	   delete all files : rm *
+
+	   deleting folder: rm r folder-name.

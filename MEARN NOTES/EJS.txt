@@ -1,0 +1,101 @@
+Embeded JavaScript Tempelating (EJS) :
+ useful when we are having the problem of using lot
+of html files.
+
+SCENERIO : let us say we are going to build a web site for a customer. this website has various 
+features .
+the client wants to post more posts on his website and we know that these posts are in html 
+and client browser is going to execute them , but what if we have 2000 posts are we going to
+create 2000 html pages? Uff! here is a solution , in such sutations we use EJS. that generates 
+html pages 
+
+
+
+HOW TO INSTALL EJS?
+
+open Hyper or teminal write the following command
+
+* npm install ejs or npm i ejs .
+* and put the below code line in the working file.
+		app.set("view engine" , "ejs");
+
+2. create a folder called views and put a reusable file in it.
+3. declare a variable inside this file , on the place where you want 
+4. Synatax:  <%= varname %>
+EXAPMLE :
+
+views>index.ejs :
+<h1> <%= varname %> </h1>
+
+aap.js :
+aap.set('view engine' ,'ejs');
+.............
+..........
+.....
+
+res.render("index", {varname:value});
+
+
+
+
+***************************************************************************
+
+    *RUNNING THE CODE INSIDE THE EJS TEMPELATE:
+
+scriptlet tag <% js code / statements %>: 
+this tag is used when we hav to write ejs   code into html document
+Every ejs code statement is wrapped with these tags.
+
+
+
+
+PASSING DATA FROM WEBPAGE TO SERVER :- 
+
+
+
+CREATING LAYOUTS: 
+every website can have one or more pages and every page contains some important inforamtion
+like html,body , link etc tags
+
+let us suppose we have hundred webpages and we are going to write these neccessry tages hundred times 
+which is time consuming and cumbersome.
+
+EJS layouts soloves this problem; by creating layouts
+
+EXAMPLE:- 
+<%- include("header") %>
+<%- include("footer") %>
+
+these header and footer are files that we have to create manually like header.ejs and footer.ejs
+and add them into views folder 
+put the header and footer code into respected footer and hearder ejs 
+
+
+
+
+
+
+
+
+
+
+UNDERSTANDING NODE MODULE EXPORTS AND HOW TO PASS DATA BW FUNCITONS AND 
+FILES:
+
+WHY:
+suppose we have hunderd lines of code in our js file and 30 lines are doing date processing and 10 lines are
+processing images and rest are doing other specific work , then it is good practice to break this program into modules and 
+later use these modules.
+
+
+1. create a new js file / modules and put specific code in it
+2. use this module into intended file by specifying
+         const date = require("module_name.js"); 
+
+in module if we have more than one file then we    write 
+module.exports.funcName  = functionName()
+...............
+..........
+
+
+

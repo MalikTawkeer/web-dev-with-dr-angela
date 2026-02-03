@@ -1,0 +1,136 @@
+               			_______________***********________________
+************************************ NODE  JS ********************************
+				_______________***********________________
+
+
+
+
+0-#how to execute node js file
+
+1. install npm lts from official node js website
+2. create a file with js extension and save it 
+3. open a terminal and goto the folder where file is present
+4. write node filename.js ,......DONE
+
+1-#the node REPL (Read Evaluation Print Loops)
+ it is a programming language environment that takes expression as user input
+and returns the result after execution. it is best for testing a js code line by line.
+
+ how to use it?
+	.write "node" command on terminal and hit enter button 
+	.now you can write code directly there like we did in browser console.
+
+2-# How to Use the Native Node Modules?
+
+ to use any module in our program we must first require that
+	
+	SYNTAX: const var_name = require("fs"); // file system module imported
+
+  fs module methods: -
+   1. copyFileSync("destionation","source"); = copies the contnt of source file into destination file.
+	conditions: 1. if there exists no file then it will create and copy the content
+			2. if destination file exists then it will copy the content from source file and overide th destiantion file content.
+
+   In order to use libs or modules that are written by someone into our projects we NPM is needed
+
+NPM :- node package manager
+ with the help of NPM we can incorporate modules of code that are very useful and we dont have to 
+a write code that is alredy availuable
+
+how to install packages using NPM
+
+command: npm package_name
+e.g: npm intall superheroes and hit enter button .....DONE
+
+the package that we used in the above exapmle has a method called random() that gives super hero names randomly
+
+USE:-------------
+      var sh = require("superheros");
+	var randomSHname = sh.random();
+	console.log(randomSHname);
+
+
+
+
+
+
+			(jshint esversion:6)
+
+
+
+*******************************************************************************************************************
+					* EXPRESS JS:
+
+It is a node js framework used to build node js applications very frequentlty and efficiently.
+
+
+
+#1-      CREATING OUR FIRST SERVER WITH EXPRESS JS:- 
+
+
+1. create  new directory  (mkdir directory-name)
+2. create new file inside the new directory (touch file-name.extension)
+3. initilize npm with this newly created file (npm init) 
+4. install express-js (npm install express)
+
+server.js code:-
+
+const express = require("express");
+const app = express();
+app.get("/", function(request, response){
+    response.send("<h1>Hello everyone</h1>")
+});
+
+app.listen(3000, function(){
+	console.log("server started at port 3000");	
+});
+
+
+
+#2-    Handling Requests and Responses the GET Request
+
+
+
+
+NODEMON :- it is utility that monitors changes in the source code and autometically restarts your server
+
+*how to install it:-
+npm install -g nodemon
+
+*how to use ?
+use "nodemon" to execute code instead of "node"
+
+
+
+
+PROCESSING POST REQUESTS WITH BODY PARSER:-
+
+1. install body parser ( npm install body-parser )
+bodyparser is ued to get data that is sent from html form.........
+
+use:
+
+const bodyParser = require("body-parser");
+
+app.use(bodyParser.urlencoded({extended: true}))  :urlencoded is used when data is received from form
+
+
+
+EXPRESS ROUTING PARAMETERS:- 
+this is used when we have project like this 
+suppose we have a news website and there are 50 options or nav bar items link home,about ...
+then there is a specific information on evry page exists there. it means whenever we try to 
+click on any option it will be opened separetly and showing that specific information then we have to 
+make 50 routes which is cumbersome task . the topic that we are exploring currenly is solution 
+to this problem.
+
+USE:
+
+app.get("/news/:topic", function(req, res){
+    res.send(req.params)
+    console.log(req.params.topic)
+});
+
+
+
+

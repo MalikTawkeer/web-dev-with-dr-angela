@@ -1,0 +1,16 @@
+Recomended breakpoints in  pixels:
+
+1.	991px
+2.	765px
+3.	479px
+
+
+mobile first design approach
+laptop first design approach
+
+
+Media Queries :
+
+@media screen and (max-width:991px) or (width < 991px)
+
+

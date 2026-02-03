@@ -1,0 +1,34 @@
+<%- include("header") -%>
+
+<body>
+  <!-- <% if(someDay === "saturday" || someDay === "sunday!") { %> 
+        <h1 style="color: green"> <%= someDay %> </h1>
+    <% }else{ %>
+        <h1 style="color: red"> <%= someDay %> </h1>
+    <% } %> -->
+
+  <div class="container">
+    <div class="some-day-div">
+      <h1><%= someDay %></h1>
+    </div>
+    <ul>
+      <form action="/del" method="post">
+      <% newListItem.forEach(function(item){%>
+        
+          <li class="item">
+            <input type="checkbox" name="checkbox" value=" <%= item._id %> " onchange="this.form.submit()"/>
+            <input type="hidden" name="listname" value=" <%= someDay %> ">
+            <%= item.name %>
+          </li>
+        
+        <% }) %>
+      </form>
+    </ul>
+    <form action="/" method="post">
+      <p><input type="text" name="newItem" placeholder="New Item" /></p>
+      <p><button type="submit" name="list" value="<%= someDay %>">+</button></p>
+    </form>
+  </div>
+</body>
+
+<%- include("footer") -%>

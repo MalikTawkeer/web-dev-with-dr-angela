@@ -1,0 +1,61 @@
+git  init : initlize the git
+ls -a : show hidden files inside the current directory
+git status : returns list of staginig area files
+
+git add filename.Extension
+git add . : to add all files inside to git
+
+
+git commit -m "TXT HERE" : create checkpoints
+git log : see the checkpoints
+git diff filename.EXTENSION : check for difference bw commited and modified files
+
+git checkout filename.extention
+
+
+remove every thing from STAGING AREA:
+git rm --cached -r .  : to remove all files from staging area
+git rm --cached <file> : 
+
+
+
+*   git is used to keep track of project files in case if your content is getting accedently erased or somtheing 
+else is happining with file content . to handle such incidents we use git.
+
+* we have two methods for handling such incidents one :-
+
+1. Handling Locally and making checkpoints.
+2. Handling Remotely and making backup on someone else's server.
+
+
+COMMANDS TO PUSH LOCAL REPOSITORY TO GITHUB
+
+1. create a repository in github account manually.
+2. goto  ur local reposotory.
+3. write ' git remote add origin https://reposotoryaddress (copy this url from github repository online) .
+    then git push -u origin master.
+
+
+
+
+GITIGNORE :-  used when we want not to push some secret files on github,
+
+1. create a file without having any extension.
+2. 
+
+
+
+
+
+
+
+
+GIT CLONING .
+
+used to clone any alredy uploaded project from github 
+
+usage:
+*git clone repository-url(https://github.com/MalikTawkeer/KMPR_GAMING_website.git).
+
+it will download the project into the directory in which we are currenlty.
+

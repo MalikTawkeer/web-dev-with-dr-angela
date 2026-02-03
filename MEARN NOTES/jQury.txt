@@ -1,0 +1,205 @@
+****************************************** jQuery *****************************************
+jQury :- it is a library that prevents us from breaking the fingers from wrinting code.
+
+* jQury and javascript does the same but only the long statements we are wrinting in the js
+   are written in short forms in jQury.
+
+Exapmle:- 
+	document.querySelector("h1")------------------------> in javascript.
+						OR 
+			$("h1")   OR  jQuery("h1")
+	
+
+
+* change color of any element on html using jQury
+
+	$("h1").css("color","red");
+
+
+
+
+#1 - HOW TO INCORPORATE JQUERY:-
+
+	1.goto google hosted libraries copy a jquery link given under 3x:
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"</script>
+	2. paste in ur html before the body end tag (</body).
+
+
+	ready method: used when jquery and javascript import tags are in head of html doc.
+	SYNTAX:
+	$(document).ready(function(){
+		$("$").CSS("color","red");
+	});
+
+#2 - SELECTING ELEMENTS BY JQUERY:-
+
+NOTE:
+document.query("paramenter") or document.queryAll("paramenter") <---------> $("parameter") or jQuery("parameter)
+	
+	1. 
+
+
+
+
+
+
+
+
+
+
+#3 - MANIPULATING STYLES USIN $
+		
+		1. $("button").css("color","red");
+		
+
+	*get values of particular methods :- console.log($("button").css("color/font-size"); it will give us the value of current color or font-size of an
+		element button
+
+
+* HOW TO ADD CLASS INTO AN HTML ELEMENT USING JQUERY:-
+    
+	 $("elemnt name").addClass("cssClassName"); :- sets class "cssClassName" into an html element.
+	 $("elemnt name").removeClass("cssClassName"); :- removes a class "cssClassName" from the html element.
+
+	EXAMPLE: 
+
+html code:-
+<h1> hello </h1>
+
+
+css code:-  
+.big-title{
+	font-size: 10rem;
+	color: red;
+	font-family: cursive;
+}
+
+
+jquery code:-
+
+$("h1").addClass("big-title"); it will add a class "big-title" into h1 tag and applies all css defined in css file
+
+
+	*ADD MULTIPLE CLASSES INTO AN HTML ELEMENT:-
+$("h1").addClass("class1 class2 ... classn");
+
+	*REMOVE MULTIPLE CLASSES FROM HTML ELEMENT:-
+$("h1").removeCLass("class1 classn");
+
+
+
+# SEE WHEATHER AN ELEMENT HAS A PARTICULAR CLASS ASSOCIATED:
+	hasClass("classNmae");
+
+$("h1").hasClass("big-title");
+
+it will return true or false if true then class is associated if false class is not associated with it
+
+
+
+
+
+
+
+
+#4 - MANIPULATING TXT USIN JQUERY
+	In order to change text of any select elemtn there are two ways to do it
+
+way 1: 		$("h1").text("new-text"); // replaces h1's text with new-text
+
+way 2:		 $("button").html("<em> hey click me </em>"); // replaces button's text with text or we can pass html code as well
+
+
+
+
+
+
+#5 -  Manipulating Attributes with jQuery
+	like changing- img val or link value etcetc of html elments 
+
+1. get attribute:  attr("attribute-name");
+	E.G: $("img").attr("src");
+	$("h1").attr("class");
+
+2. set attribute:  attr("attribute-name","new value");
+	E.G: $("img").attr("src","new value");
+	
+
+
+
+#6 ADDING EVENT LISTNERS 
+	
+
+	in js: to set click listner to all button we use below code:
+for(var i = 0 ; i<document.querySelectorAll("button").length ; i++)
+{
+	document.querySelectorAll("button").[i].addEventListner("click", fucntion(){
+							
+					document.querySelectorAll("h1").style.color = "red";	
+				});
+}
+
+
+
+#DETECT KEYPRESS OF INPUT TXT FEILD
+
+$("input").keypress(function(event){
+		console.log( event.key );
+});
+
+
+
+instead of using click or keypress events or etc we can use  ->  on("event nsme" function(){..}
+
+
+
+
+
+
+
+
+
+#6 ADDING AND REMOVING NEW ELEMENTS INTO AN HTML PAGE USING JQUERY
+
+SYNTAX:-  $("elemtn").before("add new html code");
+
+example:
+	 $("h1").before("<button>new btn</button>"); -->ADDS BUTTON BEFORE H1 TAG
+	$("h1").after("<button>new btn</button>"); -->ADDS BUTTON AFTER H1 TAG
+
+1. element.before("code..."); --> ADDS BUTTON BEFORE selected element
+	E.G: $("h1").before("<button>new btn</button>");
+
+2. element.after("code...");--> ADDS BUTTON AFTER selected element
+	 $("h1").before("<button>new btn</button>");
+
+3. element.append("code") --> ADDS BUTTON INSIDE THE SELECTED ELEMENT BEFORE selected element VALUE
+
+4. element.prepend("code")--> ADDS BUTTON INSIDE THE SELECTED ELEMENT AFTER selected element VALUE
+
+5. element.remove() --> USED TO GET RID OF ALL NEW CODES APPLIED ON THE CURRENT WEB PAGE.
+	E.G: $("button").remove();
+
+
+
+
+
+
+
+
+
+
+
+
+#7 - WEBSITE ANIMATIONS USING JQUERY
+
+	$("button").click(function(){
+
+		$("h1").hide(); / fadeOut() / fadeIn() / show() / toggle() /fadeToggle() / slideUp() / slideDown() / slideToggle() 
+		
+	});
+
+
+$("h1").animate("{new css rules}")
+
+example: $("h1").animate("{opacity: 0.5}") NOTE: the values of css rules must be numeric only

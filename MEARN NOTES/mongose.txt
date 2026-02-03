@@ -1,0 +1,20 @@
+moongose is a package used to interact with mongobd easily
+
+DELETE DATABASE:-
+use dbName
+db.dropDatabase()
+
+DELETE COLLECTION:
+db.collectionName.drop()
+
+
+installations:
+npm i mongoose
+
+how to use mongoose:
+
+cosnt monoose = require("mongoose")
+
+//connection
+
+const 

@@ -1,0 +1,127 @@
+what is API ?
+
+it is the collection of protocols, functions, commands that programmers use to develop
+softwares or interact with external system.
+
+ENDPOINTS:-   An endpoint can include a URL of a server or service.
+e.g:- https://api.kanye.rest
+
+PATH: the programming  part of a below given API is a path
+e.g: https://v2.jokeapi.dev/joke/Programming
+
+we can have multiple paths sepereated by commas in an API
+e.g: https://v2.jokeapi.dev/joke/Programming,Jokes,general
+
+PARAMETERS: We can have multiple parameters of an API, everything written after ? are parameters
+e.g: https://v2.jokeapi.dev/joke/Programming?contains=null
+
+we can have multiple parameters seperated by &
+e.g: https://v2.jokeapi.dev/joke/Programming?contains=java&joketype=single&amount=20
+
+
+
+HOW TO USE WEATHER API:
+
+1. visit openweather website.
+2. signup for free
+3. select API and here u go ...
+4. copy any weather api and paste the api key according to syntax
+
+
+
+POSTMAN:-
+* it is a tool for building, modifying and visualizing APIs.
+* To use postman tool we need to goto to postman.com website and download then install it.
+
+
+
+
+* Making GET Requests with the Node HTTPS Module :-
+
+to interact with external servers using api , we have various methods(modules) for this,
+one of the module is https which is native means built-in.
+
+
+how to use https module to interact with external server :
+
+1. require this into web app. [ const https = require("https");
+
+2. then into our app.get () method we use get() method of https module
+	app.get("/", function(req, res){
+		
+	https.get("api-url", funtion(response){
+
+	console.log(response);
+	
+		}
+		
+		});
+
+
+* How to parse JSON :-
+
+to get data from data from response we do following programming:
+
+*print response data :-
+response.on("data", function(data){
+				console.log(data);
+			});
+
+*parse JSON into javascript object:-
+response.on("data", function(data){
+		
+		const weatherData = JSON.parse(data);
+		console.log(weatherData.main.temp);  // this will print value of temperature on terminal
+});
+
+
+*converts javascript object into string:- 
+
+var obj = {
+name:"malik",
+roll:"developer";
+};
+var strObj = JSON.stringify(obj);
+
+
+*send temperature and description value to the same html page wre from the request came:-
+res.write("<h1>the temperature in london is "+ temperature +" Degree Celcius</h1> ");
+res.write("<p><h2>weather description is "+weatherDescription+"</h1></p>");
+res.send();
+
+
+
+
+
+*Using express to render a website with live API data :- 
+
+app.get("/", function(req, res){
+    // res.sendFile(__dirname +"/index.html")
+    const url = "https://api.openweathermap.org/data/2.5/weather?q=kulgam&appid=fa6e4f358a6389adc5ebfc447be07de2";
+    https.get(url, function(response){
+        console.log(response.statusCode);
+        response.on("data", function(data){
+            const weatherData = JSON.parse(data); //converts response into javascript obj
+            console.log(weatherData);
+
+            //getting temp value from weatherData object 
+            //note: we are accessing things by . 
+            const temperature = weatherData.main.temp;
+            const weatherDescription = weatherData.weather[0].description;
+            const weatherIcon = weatherData.weather[0].icon;
+            const imgURL = "http://openweathermap.org/img/wn/" + weatherIcon +"@2x.png";
+            res.write("<h1>the temperature in kulgam is "+ temperature +" Degree Celcius</h1>")
+            res.write(" <p><h2>weather description is "+weatherDescription+"</h1></p>");
+            res.write("<img src=" +imgURL+">");
+            res.send();
+        });
+    });
+});
+
+
+
+
+
+* DEPLOYING PROJECTS ON SERVER:-
+
+

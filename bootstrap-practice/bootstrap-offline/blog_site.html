@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./blog-site.css">
+  <link rel="stylesheet" href="./css/bootstrap.css">
+    <script type="text/javascript" href=".js/jquery-3.6.0.js">
+    </script>
+    <script src="https://kit.fontawesome.com/6096bf1c0e.js" crossorigin="anonymous"></script>
+
+
+</head>
+
+<body>
+
+  <!-- main section -->
+  <section id="main-section">
+    <div class="container-fluid">
+
+      <nav class="navbar navbar-expand-lg navbar-dark">
+        <a class="navbar-brand" href="#">Blog</a>
+
+        <button class="navbar-toggler bg-success" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText"
+          aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse ms-auto" id="navbarText">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#features">Features</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#pricing">Pricing</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#footer">Contact</a>
+            </li>
+          </ul>
+        </div>
+
+      </nav>
+
+      <div class="row">
+        <div class="welcome-title col-lg-6">
+          <h1 class="h1">Welcome to my blog</h1>
+          <button type="button" class="btn btn-dark btn-lg"><i class="fa-brands fa-apple"></i> Download</button>
+          <button type="button" class="btn btn-outline-light btn-lg"><i
+              class="fa-brands fa-google-play"></i>Download</button>
+        </div>
+
+        <div class="img col-lg-6">
+          <img src="./blg-mobile.png" alt="" width="100%">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Feature Section -->
+  <section id="features">
+    <div class=" row">
+      <div class="feature-box col-lg-4">
+        <i class="icon fas fa-circle-check fa-4x"></i>
+        <h2>Easy to use.</h2>
+        <p>So easy to use, even your dog could do it.</p>
+      </div>
+      <div class="feature-box col-lg-4">
+        <i class="icon fa-solid fa-bullseye fa-4x"></i>
+        <h2>Elite Clientele</h2>
+        <p>We have all the dogs, the greatest dogs.</p>
+      </div>
+      <div class="feature-box col-lg-4">
+        <i class="icon fa-solid fa-heart fa-4x"></i>
+        <h2>Guaranteed to work</h2>
+        <p>Find the love of your dog's life or your money back</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Testmonial section -->
+  <section id="testmonials">
+    <div id="testimonials-carosual" class="carousel slide" data-bs-ride="carousel" data-interval="3000">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <h2>The guy is very smart in developing and codeing.</h2>
+          <img class="testmonial-img" src="./profile-pic.jpg" alt=""><em>Malik Tawkeer</em>
+        </div>
+        <div class="carousel-item">
+          <h2>just beleive me he is nice developer</h2>
+          <img class="testmonial-img" src="./client1.png" alt=""><em>Malik Waseem</em>
+        </div>
+      </div>
+      <!-- Previous button code-->
+      <a class="carousel-control-prev" data-bs-target="#testimonials-carosual" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </a>
+      <!-- Next button code -->
+      <a class="carousel-control-next" type="button" data-bs-target="#testimonials-carosual" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </a>
+    </div>
+
+
+
+  </section>
+
+
+  <!-- service pricings section -->
+  <section id="pricing" class="service-prices container-fluid">
+
+    <div class="row">
+
+      <!-- card-1 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card">
+          <div class="card-header">
+            <h2>Android Development</h2>
+          </div>
+          <div class="card-body">
+            <h1>Total Rs 1200</h1>
+            <p>Full Application @500</p>
+            <p>Front End @300</p>
+            <p>Backend @400</p>
+            <button class="btn btn-outline-dark btn-lg btn-block btn-primary">Go</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- card-2 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card">
+          <div class="card-header">
+            <h2>Web Development</h2>
+          </div>
+          <div class="card-body">
+            <h1>Total Rs 1200</h1>
+            <p>Full Website @500</p>
+            <p>Front End @300</p>
+            <p>Backend @400</p>
+            <button class="btn btn-lg btn-block btn-dark">Go</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- card-3 -->
+      <div class="col-lg-4 col-md-12">
+        <div class="card">
+          <div class="card-header">
+            <h2>Game Development</h2>
+          </div>
+          <div class="card-body">
+            <h1>Total Rs 1200</h1>
+            <p>Full Game @500</p>
+            <p>Designs Only @300</p>
+            <p>Backend @400</p>
+            <button class="btn btn-lg btn-block btn-dark">Go</button>
+          </div>
+        </div>
+      </div>
+
+
+
+
+
+    </div>
+  </section>
+
+  <!-- CTA section -->
+  <section id="cta-section">
+    <div class="cta-div">
+      <h1>Now i hope you understood everything then download below </h1>
+      <button type="button" class="btn btn-dark btn-lg"><i class="fa-brands fa-apple"></i> Download</button>
+      <button type="button" class="btn btn-outline-light btn-lg"><i class="fa-brands fa-google-play"></i>Download</button>
+    </div>
+  </section>
+
+
+  <!-- footer  section-->
+  <footer id="footer">
+      <a href="#"><i class="footer-icon fa-brands fa-facebook"></i></a>
+      <a href="#"><i class="footer-icon fa-brands fa-linkedin"></i></a>
+      <a href="#"><i class="footer-icon fa-brands fa-square-instagram"></i></a>
+      <p>@copyright 2023 Malik Blog</p>
+  </footer>
+
+
+
+  <!-- for online  CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"
+    integrity="sha384-oBqDVmMz9ATKxIep9tiCxS/Z9fNfEXiDAYTujMAeBAsjFuCZSmKbSSUnQlmh/jp3"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.min.js"
+    integrity="sha384-cuYeSxntonz0PPNlHhBs68uyIAVpIIOZZ5JqeqvYYIcEL727kskC66kF92t6Xl2V"
+    crossorigin="anonymous"></script>
+
+  <!-- for offline -->
+
+</body>
+
+</html>

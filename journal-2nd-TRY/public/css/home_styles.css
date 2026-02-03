@@ -1,0 +1,14 @@
+h1{
+    background-color: cadetblue;
+    width: 130px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+
+p{
+    
+    height: 100px;
+    font-size: xx-large;
+    font-family: monospace;
+}

@@ -1,0 +1,17 @@
+{
+  "name": "mongodbdriver",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "malik tawkeer ul islam",
+  "license": "ISC",
+  "dependencies": {
+    "assert": "^2.0.0",
+    "mongobd": "^0.0.1-security.0",
+    "mongodb": "5.4",
+    "mongoose": "^7.1.0"
+  }
+}

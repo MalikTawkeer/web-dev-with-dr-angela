@@ -1,0 +1,182 @@
+NOTE: thes are all plural so to apply anything in them we must use them with subscript
+
+(A) document.getElementsIdByTagName("TAG_NAME") :- searches in html page for a particular tag-name
+
+examples:
+	1. document.getElementsIdByTagName("h1").style.color = "red";
+	2. document.getElementsIdByTagName("li")[2].style.color = "red";
+	3. document.getElementsIdByTagName("h3").innerHTML = "hello";
+	4. document.getElementsIdByTagName("li").length;
+
+
+(B)	4. document.getElementsByClassName("className");
+
+examples: 
+	1. document.getElementsByClassName("list");
+	2. document.getElementsByClassName("btn")[0].style.color = "green";
+
+
+(C) document.getElementById("id");
+
+examples:
+	1. document.getElementIdBy("list_id");
+	2. documnet.getElementIdBy("checkbox_id");
+
+(D) documnent.querySelector("li a").style.color = "red";
+
+examples:
+	1. document.querySelector("#un-ordered-list .list").style.color ="green";
+
+
+E) document.querySelector("hi").classList; :- gives the list of classes associated with element
+	
+examples:
+	1. document.querySelector("btn").classList;
+
+actually it is used with add property to add class ids to html element in javascript and then these class ids are defined in css for getting effect
+
+EXAMPLE:
+html:
+<button class = "btn">click me</button>
+css:
+.inivisible{
+visibility: hidden;
+}
+
+javascript:
+document.querySelector("button").classList.add("inivisible"); :- adds a class id into an elements class tag
+
+
+remove("class id"); :- used to remove alredy assigned class-id to html element
+
+toggle("class id"); :- used to remove and add property on elements if alrdy removed and added
+
+
+textContent(); :- gives only text of elemetn and add as well
+innerHTML();  :- gives everything that is in between element and also add code as well
+
+Eg: 
+html:
+<h1> malik <strong>tawkeer</strong></h1>
+css:
+javascript:
+document.querySelector("button").innerHTML; :- returns malik <strong>tawkeer</strong>
+document.querySelector("button").innerHTML = "<strong>tawkeer</strong>";
+document.querySelector("button").textContent; :- returns malik tawkeer
+
+
+
+
+
+ATTRIBUTES:
+
+attributes
+getAttribute("attribute name");
+setAttribute("attribute name","new attribute value");
+
+
+
+
+
+MAKING-CALCULATOR
+
+function add(n1, n2){
+	return n1 + n2;
+}
+
+
+function multiply(n1, n2){
+	return n1 * n2;
+}
+
+
+function calculator(n1, n2, operator){
+	return operator(n1, n2);
+}
+
+
+NOTE: those functions that take other functions as input are called higher order functions;
+
+Debugger; use this command into browser console to debug the code
+
+
+******************************************************************************************************************************
+
+OBJECTS:
+var objName = {
+	
+	attribute1:value,
+	attribute2:value,
+	attribute3:value
+}
+
+
+using constructor:
+function HouseWife(attrubute1, attrubute2 .....)
+{
+	this.attribute1 = attribute1;
+	......................	
+	................	
+	......
+	this.attributeN = attributeN;
+}
+
+var obj1 = new HouseWife(a1, .......an[1,2]);
+
+
+
+
+
+
+# we can put functions into objects
+
+function HouseKeeper(yrsOfExperience, profession, name)
+{
+	this.yrsOfExperience = yrsOfExperience;		
+	this.profession = profession;
+	this.name = name;
+	this.clean function(){
+
+		alert("cleaning in progress.");
+	}
+}
+
+# create object
+
+var obj = HouseKeeper(13, ["bedrooms", "sweping"], "abc");
+
+obj.clean();
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+function newAddEventListner(eventType, callBack){
+    var eventThatHappned = {
+        eventType: "keypress",
+        key: "a",
+        duration: "2s"
+    }
+
+    if(eventThatHappned.eventType == eventType){
+        callBack(eventThatHappned);
+    }
+}
+
+
+
+
+
+newAddEventListner("keypress", function(e){
+    console.log(e.eventType);
+});
+
+
+
+
+
+******************************************
+
+
+
+
+
